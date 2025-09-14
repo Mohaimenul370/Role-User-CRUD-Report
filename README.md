@@ -1,0 +1,1 @@
+It is a crud operation based test script in python. Where the script will generate create, read, update and delete operation. After performing the crud operation the script will generate PDF, HTML, EXCEL report. This list was tricky because there was no search box to find user for update and delete. I have to ieterate all the rows to find the user.
